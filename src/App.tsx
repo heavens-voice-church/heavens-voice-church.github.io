@@ -14,6 +14,7 @@ import { OnlineOfferingSection } from './components/OnlineOfferingSection';
 import { PrayerRequestSection } from './components/PrayerRequestSection';
 import { LocationSection } from './components/LocationSection';
 import { Footer } from './components/Footer';
+import { AdventPopup } from './components/AdventPopup';
 import { defaultCuratedPhotos } from './data/churchData';
 import { ChurchPhoto } from './types';
 import { trackPageView } from './utils/analytics';
@@ -149,6 +150,8 @@ export default function App() {
         hasPrev={selectedPhotoIndex > 0}
         hasNext={selectedPhotoIndex >= 0 && selectedPhotoIndex < defaultCuratedPhotos.length - 1}
       />
+
+      <AdventPopup />
 
       {/* Footer */}
       <Footer

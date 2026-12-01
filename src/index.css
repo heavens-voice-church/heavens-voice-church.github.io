@@ -33,3 +33,18 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #0EA5E9;
 }
+
+@keyframes advent-flicker {
+  0%, 100% { transform: scale(1, 1) rotate(-1.5deg); }
+  50% { transform: scale(1.05, 0.93) rotate(1.5deg); }
+}
+
+.advent-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: advent-flicker 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .advent-flame { animation: none; }
+}
