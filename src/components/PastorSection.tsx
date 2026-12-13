@@ -24,8 +24,8 @@ export const PastorSection: React.FC = () => {
                 <img
                   src={churchInfo.pastor.photoUrl}
                   alt={`하늘소리교회 ${churchInfo.pastor.title} ${churchInfo.pastor.name}`}
-                  width={900}
-                  height={1205}
+                  width={1062}
+                  height={1643}
                   loading="lazy"
                   className="w-full max-w-[240px] lg:max-w-[260px] rounded-2xl shadow-lg"
                 />

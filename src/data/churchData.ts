@@ -228,7 +228,7 @@ export const worshipSchedules: WorshipSchedule[] = [
     id: 'worship-afternoon',
     category: 'afternoon',
     name: '주일 오후 예배',
-    dayTime: '매주 주일 오후 01:30',
+    dayTime: '매주 주일 오후 02:00',
     description: '말씀의 깊은 은혜를 나누고 뜨거운 찬양과 합심 기도로 한 주간 세상으로 나아갈 영적 능력을 공급받는 예배입니다.',
     orderSummary: [
       '찬양과 경배',
@@ -244,7 +244,7 @@ export const worshipSchedules: WorshipSchedule[] = [
 const getSchedule = (category: WorshipSchedule['category']): WorshipSchedule =>
   worshipSchedules.find((w) => w.category === category)!;
 
-/** e.g. '오전 11:00' / '오후 01:30' */
+/** e.g. '오전 11:00' / '오후 02:00' */
 export const getWorshipTimeLabel = (category: WorshipSchedule['category']): string =>
   getSchedule(category).dayTime.replace('매주 주일 ', '');
 
