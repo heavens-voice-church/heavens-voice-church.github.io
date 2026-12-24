@@ -8,7 +8,6 @@ export {
   Check,
   CaretLeft as ChevronLeft,
   CaretRight as ChevronRight,
-  CaretDown as ChevronDown,
   ArrowSquareOut as ExternalLink,
   ArrowsOut as Maximize2,
   Quotes as Quote,
