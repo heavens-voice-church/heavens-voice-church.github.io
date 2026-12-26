@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "hvchurch",
+  "compatibility_date": "2026-12-26",
+  "assets": { "directory": "./dist" }
+}

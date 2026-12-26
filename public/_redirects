@@ -1,0 +1,4 @@
+# VerseType's service worker caches these .html paths; a redirected response would break its navigation.
+/VerseType/index.html /VerseType/ 200
+/VerseType/past.html /VerseType/past 200
+/VerseType/attendance.html /VerseType/attendance 200
