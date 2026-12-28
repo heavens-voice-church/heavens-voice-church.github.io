@@ -78,6 +78,11 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'offering', label: '헌금 안내' },
   ];
 
+  const serviceLinks = [
+    { href: '/VerseType/', label: '성경 말씀 타이핑' },
+    { href: '/bible-ai/', label: '성경 말씀 추천' },
+  ];
+
   const handleTabClick = (id: string) => {
     onSelectTab(id);
     setMobileMenuOpen(false);
@@ -113,7 +118,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <button
                   key={tab.id}
                   onClick={() => handleTabClick(tab.id)}
-                  className={`px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
+                  className={`px-2 xl:px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
                     isActive
                       ? 'bg-sky-500 text-white shadow-xs'
                       : 'text-slate-600 hover:text-sky-600 hover:bg-slate-50'
@@ -123,12 +128,15 @@ export const Header: React.FC<HeaderProps> = ({
                 </button>
               );
             })}
-            <a
-              href="/bible-ai/"
-              className="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all whitespace-nowrap text-sky-600 hover:bg-sky-50"
-            >
-              성경 말씀 추천
-            </a>
+            {serviceLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="px-2 xl:px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all whitespace-nowrap text-sky-600 hover:bg-sky-50"
+              >
+                {link.label}
+              </a>
+            ))}
           </div>
 
           {/* Mobile Menu Button */}
@@ -164,13 +172,16 @@ export const Header: React.FC<HeaderProps> = ({
                   </button>
                 );
               })}
-              <a
-                href="/bible-ai/"
-                className="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all text-left bg-sky-50 text-sky-700 hover:bg-sky-100 border border-sky-200"
-              >
-                <span>성경 말씀 추천</span>
-                <ChevronRight className="w-3.5 h-3.5 text-sky-400" />
-              </a>
+              {serviceLinks.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all text-left bg-sky-50 text-sky-700 hover:bg-sky-100 border border-sky-200"
+                >
+                  <span>{link.label}</span>
+                  <ChevronRight className="w-3.5 h-3.5 text-sky-400" />
+                </a>
+              ))}
             </div>
 
             {/* Mobile Actions */}
